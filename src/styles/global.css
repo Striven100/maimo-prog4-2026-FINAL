@@ -3081,11 +3081,9 @@ body[data-modal-open="true"] {
 
 .experience-stage .timeline-list { background: var(--paper); }
 .timeline-list li {
-  min-height: 170px;
-  padding: 1.35rem;
-  display: grid;
-  grid-template-columns: 2.5rem 3rem 1fr;
-  gap: 1rem;
+  min-height: 0;
+  padding: 0;
+  display: block;
   border-bottom: 1px solid var(--ink);
   list-style: none;
 }
