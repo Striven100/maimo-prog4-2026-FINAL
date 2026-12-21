@@ -96,7 +96,11 @@ export function mergeBundledRelease(remoteDatabase, bundledDatabase) {
     ...remoteDatabase,
     meta: { ...remoteDatabase.meta, ...bundledDatabase.meta },
     site: { ...bundledDatabase.site, ...remoteDatabase.site },
-    profile: { ...bundledDatabase.profile, ...remoteDatabase.profile },
+    profile: {
+      ...bundledDatabase.profile,
+      ...remoteDatabase.profile,
+      portraitImage: remoteDatabase.profile?.portraitImage || bundledDatabase.profile?.portraitImage || ""
+    },
     contact: { ...bundledDatabase.contact, ...remoteDatabase.contact },
     projects,
     ...mergedCollections

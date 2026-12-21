@@ -1,8 +1,8 @@
 {
   "meta": {
     "stage": "04-entrega-final",
-    "schemaVersion": 3,
-    "updatedAt": "2026-11-09T18:00:00.000Z"
+    "schemaVersion": 4,
+    "updatedAt": "2026-12-21T21:20:50.190Z"
   },
   "site": {
     "eyebrow": "Portfolio independiente / 2026",
@@ -28,7 +28,7 @@
     "role": "Diseñador UX/UI & Multimedia",
     "status": "Disponible para oportunidades UX/UI",
     "about": "Me motiva trabajar en proyectos donde pueda mejorar experiencias existentes, organizar información de forma clara y generar productos que conecten con las necesidades reales de los usuarios. Busco seguir desarrollándome en roles vinculados a UX y producto, aportando una mirada analítica, creativa y orientada a resultados.",
-    "portraitImage": ""
+    "portraitImage": "/profile/tobias-mislej.webp"
   },
   "contact": {
     "email": "tobimislej@gmail.com",
